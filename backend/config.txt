@@ -1,0 +1,15 @@
+{
+    "mqtt": {
+        "host": "mqtt://test.mosquitto.org",
+        "port": 1111,
+        "user": "",
+        "password": "",
+        "topic": "sensor/temperature"
+    },
+    "server": {
+        "port": 3000
+    },
+    "database": {
+        "path": "./data.db"
+    }
+}

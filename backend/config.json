@@ -1,0 +1,15 @@
+{
+    "mqtt": {
+        "host": "mqtt://",
+        "port": 1883,
+        "user": "", 
+        "password": "",
+        "topic": "sensor/temperature"
+    },
+    "server": {
+        "port": 3000
+    },
+    "database": {
+        "path": "./data.db"
+    }
+}
